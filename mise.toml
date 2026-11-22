@@ -2,5 +2,5 @@
 includes = ["tasks"]
 
 [tools]
-node = "latest"
+node = "24"
 "npm:tsx" = "latest"
